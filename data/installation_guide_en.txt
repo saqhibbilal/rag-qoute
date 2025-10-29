@@ -1,0 +1,8 @@
+Installation Guide — Streetlight Poles
+
+Step 1: Ensure foundation bolts are aligned and level.
+Step 2: Mount the pole securely using torque wrench (minimum 45 Nm).
+Step 3: Connect wiring using IP-rated connectors.
+Step 4: Verify LED driver voltage and test illumination.
+
+Safety Note: Only certified electricians should perform installation.

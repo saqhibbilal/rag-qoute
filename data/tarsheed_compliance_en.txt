@@ -1,0 +1,9 @@
+Tarsheed Compliance Requirements
+
+All streetlight models supplied to government projects must meet:
+- Efficiency ≥ 110 lumens per watt.
+- Power Factor ≥ 0.9.
+- Surge protection ≥ 6 kV.
+- Certified by SASO under Tarsheed program.
+
+Documentation must accompany all quotations and deliveries.
